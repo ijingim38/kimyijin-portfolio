@@ -357,21 +357,17 @@
                 </filter>
               </defs>
 
-              <!-- 배경 라운드 카드 & 핑크 원형 러그 -->
               <rect x="20" y="16" width="520" height="404" rx="36" fill="url(#isoBg)"/>
               <ellipse cx="285" cy="368" rx="228" ry="44" fill="#f7e4ea"/>
               <ellipse cx="285" cy="368" rx="200" ry="34" fill="#f4dce4" opacity="0.55"/>
 
-              <!-- 떠다니는 파스텔 도트 -->
               <circle class="iso-dot-1" cx="84" cy="322" r="8" fill="#f5b8c8"/>
               <circle class="iso-dot-2" cx="486" cy="272" r="6" fill="#f5b8c8"/>
               <circle cx="462" cy="96" r="14" fill="#fff1df" opacity="0.85"/>
 
-              <!-- 좌측 3단 파스텔 벽 선반 -->
               <g opacity="0.96">
                 <path d="M56 108 L64 106 L64 274 L56 276 Z" fill="#f1d3c4"/>
                 <path d="M188 86 L196 84 L196 248 L188 250 Z" fill="#e9c4b2"/>
-                <!-- 1단 선반 & 책 3권 -->
                 <polygon points="44,108 198,82 216,90 62,116" fill="url(#isoShelf)"/>
                 <polygon points="44,108 62,116 62,124 44,116" fill="#dfa486"/>
                 <polygon points="62,116 216,90 216,98 62,124" fill="#d49677"/>
@@ -383,4 +379,412 @@
                 <g transform="translate(106, 60)">
                   <polygon points="0,8 14,5 22,9 8,12" fill="#fffaf4"/>
                   <polygon points="0,8 8,12 8,44 0,40" fill="#eadad5"/>
-                  <polygon points="8,12 22,
+                  <polygon points="8,12 22,9 22,41 8,44" fill="#f7ece8"/>
+                </g>
+                <g transform="translate(124, 56)">
+                  <polygon points="0,8 15,5 23,9 8,12" fill="#dfd2f2"/>
+                  <polygon points="0,8 8,12 8,45 0,41" fill="#bba8dc"/>
+                  <polygon points="8,12 23,9 23,42 8,45" fill="#cbbbe8"/>
+                </g>
+                <polygon points="44,168 198,142 216,150 62,176" fill="url(#isoShelf)"/>
+                <polygon points="44,168 62,176 62,184 44,176" fill="#dfa486"/>
+                <polygon points="62,176 216,150 216,158 62,184" fill="#d49677"/>
+                <path d="M84 148 Q64 156 64 176 Q64 196 71 206" fill="none" stroke="#99b67e" stroke-width="3.5" stroke-linecap="round"/>
+                <ellipse cx="64" cy="172" rx="6" ry="4" transform="rotate(-25 64 172)" fill="#a5c289"/>
+                <ellipse cx="66" cy="188" rx="6.5" ry="4" transform="rotate(20 66 188)" fill="#94b378"/>
+                <ellipse cx="70" cy="203" rx="6" ry="4" transform="rotate(-15 70 203)" fill="#a5c289"/>
+                <ellipse cx="86" cy="134" rx="11" ry="7" transform="rotate(-35 86 134)" fill="#97b57c"/>
+                <ellipse cx="101" cy="132" rx="11" ry="7" transform="rotate(25 101 132)" fill="#adc892"/>
+                <ellipse cx="94" cy="127" rx="9" ry="7" fill="#89a86e"/>
+                <path d="M80 143 L108 143 L104 166 Q94 170 84 166 Z" fill="#fffdfb" stroke="#eadce0" stroke-width="1.5"/>
+                <polygon points="122,148 164,141 174,146 132,153" fill="#f7b6c8"/>
+                <polygon points="132,153 174,146 174,154 132,161" fill="#e596ad"/>
+                <polygon points="44,228 198,202 216,210 62,236" fill="url(#isoShelf)"/>
+                <polygon points="44,228 62,236 62,244 44,236" fill="#dfa486"/>
+                <polygon points="62,236 216,210 216,218 62,244" fill="#d49677"/>
+              </g>
+
+              <g transform="translate(332, 324)">
+                <polygon points="0,16 42,8 58,15 16,23" fill="#fffaf3"/>
+                <polygon points="0,16 16,23 16,32 0,25" fill="#e4d2cb"/>
+                <polygon points="16,23 58,15 58,24 16,32" fill="#f2e6df"/>
+                <polygon points="4,7 44,0 59,7 19,14" fill="#f7b9cb"/>
+                <polygon points="4,7 19,14 19,22 4,15" fill="#df91a8"/>
+                <polygon points="19,14 59,7 59,15 19,22" fill="#ee9fb6"/>
+              </g>
+
+              <polygon points="122,238 134,243 134,336 122,331" fill="#c78865"/>
+              <polygon points="274,204 286,209 286,296 274,291" fill="#be805e"/>
+              <polygon points="446,246 458,241 458,342 446,347" fill="#c78865"/>
+              <polygon points="108,226 280,192 472,236 300,278" fill="url(#isoDeskTop)"/>
+              <polygon points="108,226 300,278 300,292 108,240" fill="url(#isoDeskSide)"/>
+              <polygon points="300,278 472,236 472,250 300,292" fill="#d39370"/>
+              <polygon points="302,291 315,288 315,382 302,385" fill="#dc9e7b"/>
+              <polygon points="291,289 302,291 302,385 291,382" fill="#c58663"/>
+
+              <polygon points="184,210 218,203 230,208 196,215" fill="#6f676c"/>
+              <rect x="200" y="186" width="12" height="24" rx="2" fill="#5e565b"/>
+              <polygon points="318,214 352,207 368,214 334,221" fill="#6f676c"/>
+              <rect x="336" y="190" width="12" height="25" rx="2" fill="#5e565b"/>
+
+              <g filter="url(#isoShadow)">
+                <polygon points="134,114 264,94 264,186 134,208" fill="#5c5358" stroke="#4c4448" stroke-width="2" stroke-linejoin="round"/>
+                <polygon points="142,122 256,104 256,178 142,198" fill="#fffaf8"/>
+                <line x1="152" y1="142" x2="246" y2="127" stroke="#f3e3e7" stroke-width="1.5"/>
+                <line x1="152" y1="162" x2="246" y2="147" stroke="#f3e3e7" stroke-width="1.5"/>
+                <line x1="152" y1="182" x2="246" y2="167" stroke="#f3e3e7" stroke-width="1.5"/>
+                <g class="iso-chart">
+                  <polyline points="156,176 176,158 196,162 216,136 232,141 246,120" fill="none" stroke="#ee8ca7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="156" cy="176" r="4" fill="#ee8ca7"/>
+                  <circle cx="176" cy="158" r="4" fill="#ee8ca7"/>
+                  <circle cx="196" cy="162" r="4" fill="#ee8ca7"/>
+                  <circle cx="216" cy="136" r="4" fill="#ee8ca7"/>
+                  <circle cx="232" cy="141" r="4" fill="#ee8ca7"/>
+                  <circle cx="246" cy="120" r="4.5" fill="#e57595"/>
+                </g>
+              </g>
+
+              <g filter="url(#isoShadow)">
+                <polygon points="274,94 402,116 402,210 274,186" fill="#5c5358" stroke="#4c4448" stroke-width="2" stroke-linejoin="round"/>
+                <polygon points="282,104 394,123 394,199 282,178" fill="#fffaf8"/>
+                <polygon points="292,116 334,123 334,128 292,121" fill="#f5dce3"/>
+                <circle cx="378" cy="130" r="3" fill="#f3b2c4"/>
+                <circle cx="386" cy="131.5" r="3" fill="#f3b2c4"/>
+                <g class="iso-chart">
+                  <polygon points="296,144 310,146.5 310,174 296,171.5" fill="#f6b6c7"/>
+                  <polygon points="318,136 332,138.5 332,178 318,175.5" fill="#f39eb6"/>
+                  <polygon points="340,148 354,150.5 354,182 340,179.5" fill="#f7c4d2"/>
+                  <polygon points="362,132 376,134.5 376,186 362,183.5" fill="#ec89a5"/>
+                </g>
+              </g>
+
+              <g transform="translate(148, 204)">
+                <path d="M24 12 Q33 10 33 18 Q33 25 24 24" fill="none" stroke="#ee9fb5" stroke-width="4" stroke-linecap="round"/>
+                <path d="M2 8 L26 8 L24 27 Q14 31 4 27 Z" fill="#f6b5c7"/>
+                <ellipse cx="14" cy="8" rx="12" ry="4" fill="#fbd2de"/>
+                <ellipse cx="14" cy="8.5" rx="9" ry="2.8" fill="#c9878b"/>
+                <path d="M14 21 C14 21 9 17.5 9 14.8 C9 13.3 10.2 12.3 11.6 12.3 C12.6 12.3 13.5 12.9 14 13.7 C14.5 12.9 15.4 12.3 16.4 12.3 C17.8 12.3 19 13.3 19 14.8 C19 17.5 14 21 14 21 Z" fill="#fffdfb"/>
+              </g>
+
+              <g>
+                <polygon points="362,226 420,214 432,220 374,232" fill="#fffdfb" stroke="#e4d5d8" stroke-width="1.2"/>
+                <polygon points="362,226 374,232 374,236 362,230" fill="#dfd0d3"/>
+                <polygon points="374,232 432,220 432,224 374,236" fill="#ece0e2"/>
+                <line x1="373" y1="226" x2="416" y2="217" stroke="#e3d5d8" stroke-width="2" stroke-linecap="round"/>
+                <line x1="377" y1="229" x2="421" y2="220" stroke="#e3d5d8" stroke-width="2" stroke-linecap="round"/>
+              </g>
+
+              <g transform="translate(422, 162)">
+                <path d="M24 58 Q22 36 10 22" fill="none" stroke="#92ad74" stroke-width="3" stroke-linecap="round"/>
+                <path d="M25 58 Q26 32 25 14" fill="none" stroke="#92ad74" stroke-width="3" stroke-linecap="round"/>
+                <path d="M26 58 Q30 38 42 26" fill="none" stroke="#92ad74" stroke-width="3" stroke-linecap="round"/>
+                <path d="M12 25 Q-4 16 -2 4 Q12 4 17 20 Z" fill="#a8c287"/>
+                <path d="M25 18 Q18 2 26 -6 Q34 2 28 18 Z" fill="#9bb87a"/>
+                <path d="M38 28 Q46 12 56 14 Q54 28 39 31 Z" fill="#b3cc93"/>
+                <path d="M8 56 L42 56 L38 82 Q25 87 12 82 Z" fill="#f39cb4"/>
+                <ellipse cx="25" cy="56" rx="17" ry="5" fill="#f8b7c9"/>
+                <ellipse cx="25" cy="56" rx="13" ry="3.2" fill="#a67c6e"/>
+              </g>
+
+              <g>
+                <rect x="234" y="314" width="10" height="32" rx="3" fill="#776d72"/>
+                <path d="M239 342 L196 355 M239 342 L239 364 M239 342 L282 354 M239 342 L212 333 M239 342 L268 333" stroke="#776d72" stroke-width="6" stroke-linecap="round"/>
+                <circle cx="195" cy="358" r="6" fill="#635a5f"/>
+                <circle cx="239" cy="367" r="6" fill="#635a5f"/>
+                <circle cx="283" cy="357" r="6" fill="#635a5f"/>
+                <circle cx="211" cy="335" r="5" fill="#635a5f"/>
+                <circle cx="269" cy="335" r="5" fill="#635a5f"/>
+              </g>
+
+              <g>
+                <path d="M236 286 L284 286 Q296 286 296 300 L294 324 L274 324 L274 306 L236 306 Z" fill="#98a8bc"/>
+                <path d="M272 322 L302 322 Q311 322 311 330 Q311 334 301 334 L272 334 Z" fill="#fffdfb" stroke="#dfd6d8" stroke-width="1.5"/>
+              </g>
+
+              <ellipse cx="239" cy="306" rx="44" ry="16" fill="#e59cb1"/>
+              <ellipse cx="239" cy="301" rx="44" ry="15" fill="url(#isoChair)"/>
+
+              <g>
+                <path d="M216 184 Q212 142 256 142 Q298 142 298 186 Q302 216 298 242 Q294 256 280 256 L216 256 Z" fill="url(#isoHairBack)"/>
+                <path d="M214 248 Q216 218 248 218 Q280 218 286 250 L284 292 Q248 298 214 290 Z" fill="#fffcf8" stroke="#ede2e0" stroke-width="1.5"/>
+                <path d="M268 228 Q298 232 326 236 Q336 238 334 247 Q331 254 318 252 L274 248 Z" fill="#fffcf8" stroke="#ede2e0" stroke-width="1.5"/>
+                <ellipse cx="342" cy="245" rx="14" ry="7.5" fill="#e29db2"/>
+                <ellipse cx="342" cy="242.5" rx="13.5" ry="6.5" fill="#fffdfb" stroke="#e4d4d8" stroke-width="1.2"/>
+                <ellipse cx="335" cy="243" rx="8" ry="6" fill="#ffe1d2"/>
+                <g>
+                  <ellipse cx="256" cy="186" rx="36" ry="34" fill="#ffe1d2"/>
+                  <ellipse cx="242" cy="197" rx="7.5" ry="4.5" fill="#f7aebc" opacity="0.65"/>
+                  <ellipse cx="284" cy="193" rx="6.5" ry="4" fill="#f7aebc" opacity="0.65"/>
+                  <circle cx="252" cy="187" r="3.8" fill="#594642"/>
+                  <circle cx="277" cy="185" r="3.8" fill="#594642"/>
+                  <path d="M261 195 Q266 200 271 194" fill="none" stroke="#a66b68" stroke-width="2.4" stroke-linecap="round"/>
+                </g>
+                <path d="M294 185 Q294 143 255 143 Q215 143 213 188 Q211 218 206 244 Q203 258 214 264 Q227 268 237 258 Q244 248 240 226 Q236 208 228 196 Q235 178 246 168 Q250 179 255 180 Q260 168 266 167 Q271 178 276 179 Q280 169 285 168 Q290 176 294 185 Z" fill="url(#isoHairMain)"/>
+                <path d="M220 202 Q217 228 218 250" fill="none" stroke="#98766c" stroke-width="2.2" stroke-linecap="round" opacity="0.45"/>
+                <path d="M228 208 Q227 230 228 248" fill="none" stroke="#5c413a" stroke-width="1.8" stroke-linecap="round" opacity="0.35"/>
+                <circle cx="225" cy="193" r="8.5" fill="#ffe1d2"/>
+                <circle cx="226" cy="193" r="4" fill="#f5c2b2"/>
+              </g>
+
+              <g filter="url(#isoShadow)">
+                <rect x="218" y="280" width="12" height="22" rx="4" fill="#776d72"/>
+                <path d="M192 252 Q192 234 224 234 Q256 234 256 252 L256 274 Q256 286 224 286 Q192 286 192 274 Z" fill="url(#isoChair)"/>
+                <path d="M194 270 Q224 280 254 270 L254 277 Q224 288 194 277 Z" fill="#df93a9"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal" id="about">
+      <div class="wrap">
+        <div class="section-head"><span class="section-kicker">ABOUT ME</span><h2>소개</h2></div>
+        <div class="about-card">
+          <p>
+            가톨릭대학교 경영학과에서 경영 전반을 배우며 데이터 분석과 마케팅 기획,
+            팀 프로젝트 경험을 쌓고 있습니다. SQL을 활용한 데이터 분석부터 행사 운영,
+            시장 조사와 콘텐츠 기획까지 다양한 경험을 통해 문제를 이해하고 실행 가능한
+            아이디어로 연결하는 역량을 키워가고 있습니다.
+          </p>
+          <div class="about-points">
+            <div class="about-point"><strong>분석</strong><span>데이터를 바탕으로 현상을 파악</span></div>
+            <div class="about-point"><strong>이해</strong><span>소비자와 시장의 관점에서 생각</span></div>
+            <div class="about-point"><strong>실행</strong><span>팀과 협력해 아이디어를 구체화</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal" id="projects">
+      <div class="wrap">
+        <div class="section-head"><span class="section-kicker">SELECTED WORK</span><h2>프로젝트</h2><p class="section-desc">분석부터 기획까지, 직접 참여한 경험을 소개합니다.</p></div>
+        <div class="project-grid">
+          <article class="project-card">
+            <span class="project-number">PROJECT 01 · DATA ANALYSIS</span>
+            <h3>SQL 기반 이커머스 마케팅 효과 분석</h3>
+            <p>가상의 이커머스 데이터를 활용해 UX/UI 요소와 광고 채널에 따른 마케팅 효과를 비교 분석했습니다.</p>
+            <div class="tag-row"><span class="tag">SQL</span><span class="tag">데이터 분석</span><span class="tag">전환율 분석</span></div>
+            <button class="detail-button" type="button" data-project="0">상세 내용 보기 →</button>
+          </article>
+          <article class="project-card">
+            <span class="project-number">PROJECT 02 · ORGANIZATION</span>
+            <h3>GDGoC DevRel 운영진 활동</h3>
+            <p>Find-Diano와 Memory Bingo 행사의 기획, 구성, 진행 및 참여자 관리에 참여했습니다.</p>
+            <div class="tag-row"><span class="tag">행사 기획</span><span class="tag">운영</span><span class="tag">협업</span></div>
+            <button class="detail-button" type="button" data-project="1">상세 내용 보기 →</button>
+          </article>
+          <article class="project-card">
+            <span class="project-number">PROJECT 03 · MARKETING</span>
+            <h3>오소프 산학협력 프로젝트</h3>
+            <p>시장 조사와 아이디어 제안에 참여하고, 최종 발표에서 AI 인플루언서 콘텐츠 기획을 담당했습니다.</p>
+            <div class="tag-row"><span class="tag">시장 조사</span><span class="tag">콘텐츠 기획</span><span class="tag">AI 인플루언서</span></div>
+            <button class="detail-button" type="button" data-project="2">상세 내용 보기 →</button>
+          </article>
+          <article class="project-card">
+            <span class="project-number">PROJECT 04 · PRODUCT PLANNING</span>
+            <h3>캡스톤 디자인 뷰티기기 프로젝트</h3>
+            <p>뷰티기기 시장 조사를 담당하며 제품 기획에 필요한 기초 자료를 수집하고 있습니다.</p>
+            <div class="tag-row"><span class="tag">진행 중</span><span class="tag">시장 조사</span><span class="tag">제품 기획</span></div>
+            <button class="detail-button" type="button" data-project="3">상세 내용 보기 →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal" id="skills">
+      <div class="wrap">
+        <div class="section-head"><span class="section-kicker">CORE SKILLS</span><h2>역량</h2><p class="section-desc">프로젝트와 활동을 통해 쌓아온 역량입니다.</p></div>
+        <div class="skills-grid">
+          <div class="skill-card"><div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="27" height="27" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 26V6M5 26H28"/><path d="M9 21V16H13V21M16 21V10H20V21M23 21V5H27V21"/></svg></div><strong>데이터 분석</strong><span>쿼리 작성 및 결과 해석</span></div>
+          <div class="skill-card"><div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="27" height="27" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="13.5" cy="13.5" r="8"/><path d="M19.5 19.5L27 27"/></svg></div><strong>시장 조사</strong><span>시장·소비자 자료 조사</span></div>
+          <div class="skill-card"><div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="27" height="27" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a6 6 0 1 1 12 0c0 2.2-1.2 3.5-2.5 5-.8.9-1.2 1.7-1.3 2.8h-4.4c-.1-1.1-.5-1.9-1.3-2.8C11.2 16.5 10 15.2 10 13Z"/><path d="M14 24h4M14.5 27h3M16 2V0M5 13H2M30 13h-3M7.5 4.5 5.5 2.5M24.5 4.5l2-2"/></svg></div><strong>콘텐츠 기획</strong><span>마케팅 아이디어 구체화</span></div>
+          <div class="skill-card"><div class="skill-icon">↔</div><strong>협업</strong><span>팀원과 공동 목표 수행</span></div>
+          <div class="skill-card"><div class="skill-icon">◎</div><strong>커뮤니케이션</strong><span>참여자 안내 및 정보 전달</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal" id="activities">
+      <div class="wrap">
+        <div class="section-head"><span class="section-kicker">ACTIVITY LOG</span><h2>활동기록</h2></div>
+        <div class="activity-list">
+          <article class="activity-card"><div class="activity-date">2024.03</div><div><h3>가톨릭대학교 입학</h3><p>경영학과 입학 후 경영학 전공 과정 이수 시작</p></div></article>
+          <article class="activity-card"><div class="activity-date">2024.04 – 2024.05</div><div><h3>설빙 근무</h3><p>매장 업무 및 고객 응대 경험</p></div></article>
+          <article class="activity-card"><div class="activity-date">2025.09 – 2025.12</div><div><h3>GDGoC DevRel 운영진</h3><p>Find-Diano 및 Memory Bingo 행사 기획·운영, 참여자 관리</p></div></article>
+          <article class="activity-card"><div class="activity-date">2026.04 – 2026.06</div><div><h3>CGV 근무</h3><p>영화관 현장 업무 및 고객 응대 경험</p></div></article>
+          <article class="activity-card"><div class="activity-date">2026 – 2027</div><div><h3>프랑스 ICES 교환학생 준비</h3><p>2027년 교환학생 파견을 앞두고 외국어 학습 및 해외 수학 준비 진행</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal" id="contact">
+      <div class="wrap">
+        <div class="section-head"><span class="section-kicker">CONTACT</span><h2>이메일</h2></div>
+        <div class="contact-card">
+          <div><strong>함께 이야기 나누고 싶다면 연락해 주세요.</strong><p>프로젝트와 경험에 관한 문의를 환영합니다.</p></div>
+          <div class="contact-actions">
+            <span class="email-link">dlwls090703@naver.com</span>
+            <div class="contact-buttons">
+              <button class="btn btn-primary" id="copyEmailBtn" type="button">이메일 주소 복사</button>
+            </div>
+            <span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">© 2026 YiJin Kim. Personal Portfolio.</div></footer>
+
+  <button class="pause-control" id="motionToggle" type="button" aria-pressed="false">움직임 멈추기</button>
+
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-top">
+        <div><span class="project-number" id="modalKicker"></span><h3 id="modalTitle"></h3></div>
+        <button class="modal-close" id="modalClose" type="button" aria-label="상세보기 닫기">닫기 ✕</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('is-open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('is-open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    const projectDetails = [
+      {
+        kicker: 'PROJECT 01 · DATA ANALYSIS',
+        title: 'SQL 기반 이커머스 마케팅 효과 분석',
+        body: `<p><strong>프로젝트 개요</strong><br>데이터베이스활용 수업 팀 프로젝트로, 가상의 이커머스 매출 데이터를 구성해 마케팅 효과를 분석했습니다.</p>
+          <p><strong>담당 업무</strong></p><ul><li>UX/UI 요소별 마케팅 효과 분석 SQL 쿼리 작성</li><li>광고 채널별 마케팅 효과 분석 SQL 쿼리 작성</li><li>분석 결과 해석 및 개선 방향 도출</li><li>프로젝트 보고서 작성</li><li>최종 발표 PPT는 팀원들과 공동 제작</li></ul>
+          <p><strong>분석 내용</strong><br>UI 위치별 구매 전환율과 TikTok·YouTube·네이버·X·인스타그램 등 광고 채널별 구매 전환율을 비교했습니다. 분석 결과를 바탕으로 UI 사용성과 광고 운영의 개선 방향을 제안했습니다.</p>
+          <p><strong>사용 도구</strong><br>SQL</p>`
+      },
+      {
+        kicker: 'PROJECT 02 · ORGANIZATION',
+        title: 'GDGoC DevRel 운영진 활동',
+        body: `<p><strong>활동 개요</strong><br>Google Developer Groups on Campus의 DevRel 운영진으로 활동하며 Find-Diano와 Memory Bingo 행사를 함께 기획하고 운영했습니다.</p>
+          <p><strong>담당 업무</strong></p><ul><li>운영진과 행사 아이디어 및 진행 방식 논의</li><li>Find-Diano 쪽지를 숨길 장소 선정</li><li>행사 구성 및 현장 진행</li><li>Memory Bingo 완성 참여자 확인 및 명단 정리</li><li>정리한 결과를 회장에게 전달</li></ul>
+          <p><strong>배운 점</strong><br>행사 운영은 아이디어뿐 아니라 세부 준비, 현장 대응, 참여자 관리와 정확한 정보 전달이 함께 이루어져야 한다는 점을 경험했습니다.</p>`
+      },
+      {
+        kicker: 'PROJECT 03 · MARKETING',
+        title: '오소프 산학협력 프로젝트',
+        body: `<p><strong>프로젝트 개요</strong><br>뷰티 브랜드 관련 산학협력 프로젝트에서 시장 조사와 마케팅 아이디어 제안에 참여했습니다.</p>
+          <p><strong>담당 업무</strong></p><ul><li>시장 조사 및 아이디어 제안</li><li>중간 발표를 위한 자료 조사</li><li>최종 발표 PPT 공동 제작</li><li>최종 발표 자료 중 AI 인플루언서 파트 담당</li></ul>
+          <p><strong>AI 인플루언서 기획</strong><br>20대 초보 메이크업 소비자를 대상으로 한 가상 크리에이터와 '화알못 탈출일기' 콘셉트의 숏폼 콘텐츠 방향을 제안했습니다. 제품의 특징을 콘텐츠 안에서 자연스럽게 전달하는 방식을 고민했습니다.</p>`
+      },
+      {
+        kicker: 'PROJECT 04 · PRODUCT PLANNING · IN PROGRESS',
+        title: '캡스톤 디자인 뷰티기기 프로젝트',
+        body: `<p><strong>프로젝트 개요</strong><br>캡스톤 디자인 수업에서 진행 중인 팀 프로젝트입니다. 수정화장 과정에서 발생하는 불편함을 해결하기 위한 뷰티기기를 기획하고 있습니다.</p>
+          <p><strong>담당 업무</strong></p><ul><li>뷰티기기 시장 조사</li><li>제품 기획을 위한 기초 자료 수집</li><li>시장 및 관련 정보 조사</li></ul>
+          <p><strong>진행 상태</strong><br>현재 프로젝트 진행 중이며, 최종 결과물은 아직 도출되지 않았습니다. 프로젝트가 진행됨에 따라 조사 내용과 결과를 업데이트할 예정입니다.</p>`
+      }
+    ];
+    const modal = document.getElementById('projectModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalKicker = document.getElementById('modalKicker');
+    const modalBody = document.getElementById('modalBody');
+    const modalClose = document.getElementById('modalClose');
+    let lastFocused = null;
+    document.querySelectorAll('[data-project]').forEach(button => {
+      button.addEventListener('click', () => {
+        const item = projectDetails[Number(button.dataset.project)];
+        if (!item) return;
+        lastFocused = button;
+        modalKicker.textContent = item.kicker;
+        modalTitle.textContent = item.title;
+        modalBody.innerHTML = item.body;
+        modal.classList.add('is-open');
+        modalClose.focus();
+      });
+    });
+    function closeModal() {
+      modal.classList.remove('is-open');
+      if (lastFocused) lastFocused.focus();
+    }
+    modalClose.addEventListener('click', closeModal);
+    modal.addEventListener('click', event => { if (event.target === modal) closeModal(); });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
+    });
+
+    const copyEmailBtn = document.getElementById('copyEmailBtn');
+    const copyFeedback = document.getElementById('copyFeedback');
+    const emailAddress = 'dlwls090703@naver.com';
+    let copyResetTimer = null;
+
+    function fallbackCopyText(text) {
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      tempInput.setAttribute('readonly', '');
+      tempInput.style.position = 'fixed';
+      tempInput.style.opacity = '0';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      let copied = false;
+      try {
+        copied = document.execCommand('copy');
+      } catch (err) {
+        copied = false;
+      }
+      document.body.removeChild(tempInput);
+      return copied;
+    }
+
+    copyEmailBtn.addEventListener('click', async () => {
+      let copied = false;
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(emailAddress);
+          copied = true;
+        } catch (err) {
+          copied = fallbackCopyText(emailAddress);
+        }
+      } else {
+        copied = fallbackCopyText(emailAddress);
+      }
+
+      if (copied) {
+        copyEmailBtn.textContent = '복사 완료!';
+        copyFeedback.textContent = '이메일 주소가 복사되었습니다.';
+        clearTimeout(copyResetTimer);
+        copyResetTimer = setTimeout(() => {
+          copyEmailBtn.textContent = '이메일 주소 복사';
+          copyFeedback.textContent = '';
+        }, 2000);
+      }
+    });
+
+    const revealElements = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealElements.forEach(el => revealObserver.observe(el));
+    } else {
+      revealElements.forEach(el => el.classList.add('is-visible'));
+    }
+
+    const scene = document.getElementById('studioMotion');
+    const motionToggle = document.getElementById('motionToggle');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const coarsePointer = window.matchMedia('(
