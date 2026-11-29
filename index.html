@@ -248,7 +248,7 @@
       .scene-motion { max-width: 500px; }
       .skills-grid { grid-template-columns: repeat(3, 1fr); }
     }
-    @media (max-width: 600px) {
+    @media (max-width: 640px) {
       .wrap { width: min(100% - 30px, 520px); }
       .nav { min-height: 64px; }
       .menu-toggle { display: inline-flex; }
@@ -260,7 +260,6 @@
       .nav-links.is-open { display: flex; }
       .hero { padding: 38px 0 35px; }
       .hero-lead { font-size: 1rem; }
-      .hero-actions .btn { width: 100%; }
       section { padding: 40px 0; }
       .project-grid { grid-template-columns: 1fr; }
       .about-points { grid-template-columns: 1fr; }
@@ -357,17 +356,21 @@
                 </filter>
               </defs>
 
+              <!-- 배경 라운드 카드 & 핑크 원형 러그 -->
               <rect x="20" y="16" width="520" height="404" rx="36" fill="url(#isoBg)"/>
               <ellipse cx="285" cy="368" rx="228" ry="44" fill="#f7e4ea"/>
               <ellipse cx="285" cy="368" rx="200" ry="34" fill="#f4dce4" opacity="0.55"/>
 
+              <!-- 떠다니는 파스텔 도트 -->
               <circle class="iso-dot-1" cx="84" cy="322" r="8" fill="#f5b8c8"/>
               <circle class="iso-dot-2" cx="486" cy="272" r="6" fill="#f5b8c8"/>
               <circle cx="462" cy="96" r="14" fill="#fff1df" opacity="0.85"/>
 
+              <!-- 좌측 3단 파스텔 벽 선반 -->
               <g opacity="0.96">
                 <path d="M56 108 L64 106 L64 274 L56 276 Z" fill="#f1d3c4"/>
                 <path d="M188 86 L196 84 L196 248 L188 250 Z" fill="#e9c4b2"/>
+                <!-- 1단 선반 & 책 3권 -->
                 <polygon points="44,108 198,82 216,90 62,116" fill="url(#isoShelf)"/>
                 <polygon points="44,108 62,116 62,124 44,116" fill="#dfa486"/>
                 <polygon points="62,116 216,90 216,98 62,124" fill="#d49677"/>
@@ -386,6 +389,7 @@
                   <polygon points="0,8 8,12 8,45 0,41" fill="#bba8dc"/>
                   <polygon points="8,12 23,9 23,42 8,45" fill="#cbbbe8"/>
                 </g>
+                <!-- 2단 선반 & 미니 화분/책 -->
                 <polygon points="44,168 198,142 216,150 62,176" fill="url(#isoShelf)"/>
                 <polygon points="44,168 62,176 62,184 44,176" fill="#dfa486"/>
                 <polygon points="62,176 216,150 216,158 62,184" fill="#d49677"/>
@@ -399,11 +403,13 @@
                 <path d="M80 143 L108 143 L104 166 Q94 170 84 166 Z" fill="#fffdfb" stroke="#eadce0" stroke-width="1.5"/>
                 <polygon points="122,148 164,141 174,146 132,153" fill="#f7b6c8"/>
                 <polygon points="132,153 174,146 174,154 132,161" fill="#e596ad"/>
+                <!-- 3단 선반 -->
                 <polygon points="44,228 198,202 216,210 62,236" fill="url(#isoShelf)"/>
                 <polygon points="44,228 62,236 62,244 44,236" fill="#dfa486"/>
                 <polygon points="62,236 216,210 216,218 62,244" fill="#d49677"/>
               </g>
 
+              <!-- 바닥 오른쪽 쌓인 책 2권 -->
               <g transform="translate(332, 324)">
                 <polygon points="0,16 42,8 58,15 16,23" fill="#fffaf3"/>
                 <polygon points="0,16 16,23 16,32 0,25" fill="#e4d2cb"/>
@@ -413,6 +419,7 @@
                 <polygon points="19,14 59,7 59,15 19,22" fill="#ee9fb6"/>
               </g>
 
+              <!-- 책상 다리 & 아이소메트릭 상판 -->
               <polygon points="122,238 134,243 134,336 122,331" fill="#c78865"/>
               <polygon points="274,204 286,209 286,296 274,291" fill="#be805e"/>
               <polygon points="446,246 458,241 458,342 446,347" fill="#c78865"/>
@@ -422,11 +429,13 @@
               <polygon points="302,291 315,288 315,382 302,385" fill="#dc9e7b"/>
               <polygon points="291,289 302,291 302,385 291,382" fill="#c58663"/>
 
+              <!-- 듀얼 모니터 스탠드 -->
               <polygon points="184,210 218,203 230,208 196,215" fill="#6f676c"/>
               <rect x="200" y="186" width="12" height="24" rx="2" fill="#5e565b"/>
               <polygon points="318,214 352,207 368,214 334,221" fill="#6f676c"/>
               <rect x="336" y="190" width="12" height="25" rx="2" fill="#5e565b"/>
 
+              <!-- 왼쪽 모니터 (핑크 꺾은선 그래프) -->
               <g filter="url(#isoShadow)">
                 <polygon points="134,114 264,94 264,186 134,208" fill="#5c5358" stroke="#4c4448" stroke-width="2" stroke-linejoin="round"/>
                 <polygon points="142,122 256,104 256,178 142,198" fill="#fffaf8"/>
@@ -444,6 +453,7 @@
                 </g>
               </g>
 
+              <!-- 오른쪽 모니터 (핑크 막대 그래프) -->
               <g filter="url(#isoShadow)">
                 <polygon points="274,94 402,116 402,210 274,186" fill="#5c5358" stroke="#4c4448" stroke-width="2" stroke-linejoin="round"/>
                 <polygon points="282,104 394,123 394,199 282,178" fill="#fffaf8"/>
@@ -458,6 +468,7 @@
                 </g>
               </g>
 
+              <!-- 왼쪽 하트 머그컵 -->
               <g transform="translate(148, 204)">
                 <path d="M24 12 Q33 10 33 18 Q33 25 24 24" fill="none" stroke="#ee9fb5" stroke-width="4" stroke-linecap="round"/>
                 <path d="M2 8 L26 8 L24 27 Q14 31 4 27 Z" fill="#f6b5c7"/>
@@ -466,6 +477,7 @@
                 <path d="M14 21 C14 21 9 17.5 9 14.8 C9 13.3 10.2 12.3 11.6 12.3 C12.6 12.3 13.5 12.9 14 13.7 C14.5 12.9 15.4 12.3 16.4 12.3 C17.8 12.3 19 13.3 19 14.8 C19 17.5 14 21 14 21 Z" fill="#fffdfb"/>
               </g>
 
+              <!-- 오른쪽 화이트 키보드 -->
               <g>
                 <polygon points="362,226 420,214 432,220 374,232" fill="#fffdfb" stroke="#e4d5d8" stroke-width="1.2"/>
                 <polygon points="362,226 374,232 374,236 362,230" fill="#dfd0d3"/>
@@ -474,6 +486,7 @@
                 <line x1="377" y1="229" x2="421" y2="220" stroke="#e3d5d8" stroke-width="2" stroke-linecap="round"/>
               </g>
 
+              <!-- 오른쪽 분홍 화분 & 초록 잎사귀 -->
               <g transform="translate(422, 162)">
                 <path d="M24 58 Q22 36 10 22" fill="none" stroke="#92ad74" stroke-width="3" stroke-linecap="round"/>
                 <path d="M25 58 Q26 32 25 14" fill="none" stroke="#92ad74" stroke-width="3" stroke-linecap="round"/>
@@ -486,6 +499,7 @@
                 <ellipse cx="25" cy="56" rx="13" ry="3.2" fill="#a67c6e"/>
               </g>
 
+              <!-- 의자 다리 & 바퀴 -->
               <g>
                 <rect x="234" y="314" width="10" height="32" rx="3" fill="#776d72"/>
                 <path d="M239 342 L196 355 M239 342 L239 364 M239 342 L282 354 M239 342 L212 333 M239 342 L268 333" stroke="#776d72" stroke-width="6" stroke-linecap="round"/>
@@ -496,36 +510,69 @@
                 <circle cx="269" cy="335" r="5" fill="#635a5f"/>
               </g>
 
+              <!-- 캐릭터 다리와 하얀 운동화 -->
               <g>
                 <path d="M236 286 L284 286 Q296 286 296 300 L294 324 L274 324 L274 306 L236 306 Z" fill="#98a8bc"/>
                 <path d="M272 322 L302 322 Q311 322 311 330 Q311 334 301 334 L272 334 Z" fill="#fffdfb" stroke="#dfd6d8" stroke-width="1.5"/>
               </g>
 
+              <!-- 분홍색 회전 의자 좌판 -->
               <ellipse cx="239" cy="306" rx="44" ry="16" fill="#e59cb1"/>
               <ellipse cx="239" cy="301" rx="44" ry="15" fill="url(#isoChair)"/>
 
+              <!-- 캐릭터: 자연스럽게 이어지는 긴 갈색 생머리 + 상체 + 얼굴 -->
               <g>
+                <!-- 1. 뒷머리 전체 볼륨 (등 뒤와 오른쪽 어깨 뒤로 하나로 자연스럽게 흐르는 실루엣) -->
                 <path d="M216 184 Q212 142 256 142 Q298 142 298 186 Q302 216 298 242 Q294 256 280 256 L216 256 Z" fill="url(#isoHairBack)"/>
+
+                <!-- 2. 흰색 니트 스웨터 & 마우스를 잡은 오른팔 -->
                 <path d="M214 248 Q216 218 248 218 Q280 218 286 250 L284 292 Q248 298 214 290 Z" fill="#fffcf8" stroke="#ede2e0" stroke-width="1.5"/>
                 <path d="M268 228 Q298 232 326 236 Q336 238 334 247 Q331 254 318 252 L274 248 Z" fill="#fffcf8" stroke="#ede2e0" stroke-width="1.5"/>
+
+                <!-- 마우스 & 오른손 -->
                 <ellipse cx="342" cy="245" rx="14" ry="7.5" fill="#e29db2"/>
                 <ellipse cx="342" cy="242.5" rx="13.5" ry="6.5" fill="#fffdfb" stroke="#e4d4d8" stroke-width="1.2"/>
                 <ellipse cx="335" cy="243" rx="8" ry="6" fill="#ffe1d2"/>
+
+                <!-- 3. 얼굴 & 표정 -->
                 <g>
                   <ellipse cx="256" cy="186" rx="36" ry="34" fill="#ffe1d2"/>
+                  <!-- 발그레한 볼 -->
                   <ellipse cx="242" cy="197" rx="7.5" ry="4.5" fill="#f7aebc" opacity="0.65"/>
                   <ellipse cx="284" cy="193" rx="6.5" ry="4" fill="#f7aebc" opacity="0.65"/>
+                  <!-- 눈 & 미소 -->
                   <circle cx="252" cy="187" r="3.8" fill="#594642"/>
                   <circle cx="277" cy="185" r="3.8" fill="#594642"/>
                   <path d="M261 195 Q266 200 271 194" fill="none" stroke="#a66b68" stroke-width="2.4" stroke-linecap="round"/>
                 </g>
-                <path d="M294 185 Q294 143 255 143 Q215 143 213 188 Q211 218 206 244 Q203 258 214 264 Q227 268 237 258 Q244 248 240 226 Q236 208 228 196 Q235 178 246 168 Q250 179 255 180 Q260 168 266 167 Q271 178 276 179 Q280 169 285 168 Q290 176 294 185 Z" fill="url(#isoHairMain)"/>
+
+                <!-- 4. 하나로 부드럽게 연결된 앞머리와 왼쪽 긴 생머리 -->
+                <path d="M294 185
+                         Q294 143 255 143
+                         Q215 143 213 188
+                         Q211 218 206 244
+                         Q203 258 214 264
+                         Q227 268 237 258
+                         Q244 248 240 226
+                         Q236 208 228 196
+                         Q235 178 246 168
+                         Q250 179 255 180
+                         Q260 168 266 167
+                         Q271 178 276 179
+                         Q280 169 285 168
+                         Q290 176 294 185 Z"
+                      fill="url(#isoHairMain)"/>
+
+                <!-- 머리카락의 부드러운 결 하이라이트 -->
                 <path d="M220 202 Q217 228 218 250" fill="none" stroke="#98766c" stroke-width="2.2" stroke-linecap="round" opacity="0.45"/>
                 <path d="M228 208 Q227 230 228 248" fill="none" stroke="#5c413a" stroke-width="1.8" stroke-linecap="round" opacity="0.35"/>
+
+                <!-- 5. 귀 (머리카락 사이로 살짝 보이는 디테일) -->
                 <circle cx="225" cy="193" r="8.5" fill="#ffe1d2"/>
                 <circle cx="226" cy="193" r="4" fill="#f5c2b2"/>
               </g>
 
+              <!-- 분홍색 회전 의자 등받이 -->
               <g filter="url(#isoShadow)">
                 <rect x="218" y="280" width="12" height="22" rx="4" fill="#776d72"/>
                 <path d="M192 252 Q192 234 224 234 Q256 234 256 252 L256 274 Q256 286 224 286 Q192 286 192 274 Z" fill="url(#isoChair)"/>
@@ -650,6 +697,7 @@
   </div>
 
   <script>
+    // 모바일 메뉴
     const menuToggle = document.getElementById('menuToggle');
     const navLinks = document.getElementById('navLinks');
     menuToggle.addEventListener('click', () => {
@@ -663,6 +711,7 @@
       });
     });
 
+    // 프로젝트 상세보기
     const projectDetails = [
       {
         kicker: 'PROJECT 01 · DATA ANALYSIS',
@@ -722,6 +771,7 @@
       if (event.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
     });
 
+    // 이메일 주소 복사
     const copyEmailBtn = document.getElementById('copyEmailBtn');
     const copyFeedback = document.getElementById('copyFeedback');
     const emailAddress = 'dlwls090703@naver.com';
@@ -769,6 +819,7 @@
       }
     });
 
+    // 스크롤 페이드업 애니메이션
     const revealElements = document.querySelectorAll('.reveal');
     if ('IntersectionObserver' in window) {
       const revealObserver = new IntersectionObserver((entries, observer) => {
@@ -784,7 +835,100 @@
       revealElements.forEach(el => el.classList.add('is-visible'));
     }
 
+    // 작업실 장식 움직임: RAF 시간 기반 부유 + 데스크톱 포인터/스크롤 반응
     const scene = document.getElementById('studioMotion');
     const motionToggle = document.getElementById('motionToggle');
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const coarsePointer = window.matchMedia('(
+    const coarsePointer = window.matchMedia('(pointer: coarse)');
+    let paused = reduceMotion.matches;
+    let pageHidden = document.hidden;
+    let rafId = 0;
+    let startTime = null;
+    let pointerX = 0, pointerY = 0, currentX = 0, currentY = 0;
+    let scrollTarget = 0, currentScroll = 0;
+    let lastFrame = 0;
+
+    function updateMotionButton() {
+      motionToggle.textContent = paused ? '움직임 재생하기' : '움직임 멈추기';
+      motionToggle.setAttribute('aria-pressed', String(paused));
+    }
+    function canAnimate() {
+      return !paused && !pageHidden && !reduceMotion.matches;
+    }
+    function stopFrame() {
+      if (rafId) cancelAnimationFrame(rafId);
+      rafId = 0;
+      lastFrame = 0;
+    }
+    function resetScene() {
+      scene.style.transform = 'translate3d(0, 0, 0) rotate(0deg)';
+    }
+    function frame(timestamp) {
+      if (!canAnimate()) { stopFrame(); return; }
+      if (startTime === null) startTime = timestamp;
+      const elapsed = timestamp - startTime;
+      const delta = lastFrame ? Math.min((timestamp - lastFrame) / 1000, 0.05) : 0;
+      lastFrame = timestamp;
+
+      // 약 6.5초 주기의 부드러운 상하 부유(최대 6px)
+      const floatY = Math.sin((elapsed / 6500) * Math.PI * 2) * 6;
+
+      // 포인터 목표값을 부드럽게 따라감. 터치/모바일에서는 포인터 추적 비활성화.
+      currentX += (pointerX - currentX) * Math.min(1, delta * 4);
+      currentY += (pointerY - currentY) * Math.min(1, delta * 4);
+      currentScroll += (scrollTarget - currentScroll) * Math.min(1, delta * 5);
+
+      const x = currentX;
+      const y = floatY + currentY - currentScroll;
+      const tilt = Math.max(-4, Math.min(4, currentX * 0.45));
+      scene.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) rotate(${tilt.toFixed(2)}deg)`;
+      rafId = requestAnimationFrame(frame);
+    }
+    function startFrame() {
+      if (!canAnimate() || rafId) return;
+      startTime = null;
+      lastFrame = 0;
+      rafId = requestAnimationFrame(frame);
+    }
+    function refreshMotion() {
+      if (canAnimate()) startFrame();
+      else { stopFrame(); resetScene(); }
+      updateMotionButton();
+    }
+
+    if (!coarsePointer.matches) {
+      window.addEventListener('pointermove', event => {
+        const rect = scene.getBoundingClientRect();
+        const centerX = rect.left + rect.width / 2;
+        const centerY = rect.top + rect.height / 2;
+        const maxMove = 8;
+        pointerX = Math.max(-maxMove, Math.min(maxMove, (event.clientX - centerX) / 28));
+        pointerY = Math.max(-maxMove, Math.min(maxMove, (event.clientY - centerY) / 38));
+      }, { passive: true });
+      window.addEventListener('pointerleave', () => { pointerX = 0; pointerY = 0; });
+    }
+    window.addEventListener('scroll', () => {
+      if (coarsePointer.matches) return;
+      const rect = scene.getBoundingClientRect();
+      const viewportCenter = window.innerHeight * 0.55;
+      const passed = Math.max(0, viewportCenter - rect.top);
+      scrollTarget = Math.min(20, passed * 0.08);
+    }, { passive: true });
+
+    motionToggle.addEventListener('click', () => {
+      paused = !paused;
+      refreshMotion();
+    });
+    document.addEventListener('visibilitychange', () => {
+      pageHidden = document.hidden;
+      refreshMotion();
+    });
+    reduceMotion.addEventListener?.('change', event => {
+      if (event.matches) paused = true;
+      refreshMotion();
+    });
+    updateMotionButton();
+    refreshMotion();
+  </script>
+</body>
+</html>
