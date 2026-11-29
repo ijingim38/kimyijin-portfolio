@@ -871,7 +871,7 @@
       lastFrame = timestamp;
 
       // 약 6.5초 주기의 부드러운 상하 부유(최대 6px)
-      const floatY = Math.sin((elapsed / 6500) * Math.PI * 2) * 6;
+      const floatY = Math.sin((elapsed / 6500) * Math.PI * 2) * 3;
 
       // 포인터 목표값을 부드럽게 따라감. 터치/모바일에서는 포인터 추적 비활성화.
       currentX += (pointerX - currentX) * Math.min(1, delta * 4);
@@ -912,7 +912,7 @@
       const rect = scene.getBoundingClientRect();
       const viewportCenter = window.innerHeight * 0.55;
       const passed = Math.max(0, viewportCenter - rect.top);
-      scrollTarget = Math.min(20, passed * 0.08);
+      scrollTarget = Math.min(10, passed * 0.08);
     }, { passive: true });
 
     motionToggle.addEventListener('click', () => {
